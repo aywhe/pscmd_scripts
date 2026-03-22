@@ -1,6 +1,6 @@
 # 配置区域
 $TargetPath = "C:\"
-$OutputFile = ".\C_Drive_Deep_Folders.txt"
+$OutputFile = "$env:USERPROFILE\Desktop\C_Drive_Deep_Folders.txt"
 $MinSizeMB = 200    # 阈值：只列出总大小超过 200MB 的文件夹
 $MaxDepth = 10      # 最大深度：防止无限递归，通常 10 层足够深了
 
